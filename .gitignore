@@ -5,6 +5,10 @@ Intermediate/
 Plugins/**/Intermediate/*
 Saved/
 Plugins/**/Saved/*
+Binaries/
+Plugins/**/Binaries/*
+UpgradeLog*.htm
+_UpgradeReport_Files/
 
 # Visual Studio / Rider / IDE
 .vs/
